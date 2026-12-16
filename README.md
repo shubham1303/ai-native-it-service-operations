@@ -47,6 +47,7 @@ saved its reasoning next to the source references and packet hashes
 judgments, so treat them as notes, not ground truth.
 
 Longer write-ups:
+- [docs/ai-use-case-assessment.md](docs/ai-use-case-assessment.md) - one-page summary: should AI be used here, and what would change the answer
 - [docs/operational-discovery.md](docs/operational-discovery.md) - baseline numbers
 - [docs/problem-validation.md](docs/problem-validation.md) - the milestone 4 review
 - [docs/avoidability-evidence-standard.md](docs/avoidability-evidence-standard.md) - what would count as "avoidable"
